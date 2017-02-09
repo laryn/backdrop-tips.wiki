@@ -1,4 +1,4 @@
-]A particular example from @serundeputy](https://github.com/backdrop/backdrop-issues/issues/2315#issuecomment-272624819):
+[A particular example from @serundeputy](https://github.com/backdrop/backdrop-issues/issues/2315#issuecomment-272624819):
 
   * Enable the `Testing` module on `admin/modules`
   * Visit the `/admin/config/development/testing` page
