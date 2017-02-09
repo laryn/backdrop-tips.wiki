@@ -1,0 +1,11 @@
+Visit the PR link (usually posted in the first comment of an issue), then switch to the "Commits" tab and click on the "< >" button that shows "Browse the repository at this point in the history" when you hover over it:
+
+![backdrop-github-getting_to_the_pr_branch](https://cloud.githubusercontent.com/assets/2423362/22174439/f9bf7bf2-e032-11e6-9b80-08baa0162bb6.png)
+
+...then click the big, green "clone or download" button and download the zip file:
+
+![backdrop-github-download_a_version_of_core_with_the_pr_changes](https://cloud.githubusercontent.com/assets/2423362/22174447/20fa95bc-e033-11e6-93d7-69697eabd037.png)
+
+That gets you a version of Backdrop core that includes the PR changes 😉 
+
+Credit: [@klonos](https://github.com/backdrop/backdrop-issues/issues/2480#issuecomment-274259376)
