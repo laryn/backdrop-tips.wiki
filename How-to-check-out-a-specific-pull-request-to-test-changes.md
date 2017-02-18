@@ -9,3 +9,19 @@ Visit the PR link (usually posted in the first comment of an issue), then switch
 That gets you a version of Backdrop core that includes the PR changes 😉 
 
 Credit: [@klonos](https://github.com/backdrop/backdrop-issues/issues/2480#issuecomment-274259376)
+
+-----------
+
+#How to get a PR into my fork 
+*(in such a way that I can make sure it works with current dev and potentially update or replace the PR.)*
+
+Example from @serundeputy on Gitter:
+
+>issue these commands from your checkout of backdrop
+
+```
+git checkout -b sd-backdrop-BD-1853 1.x
+git pull https://github.com/sd-backdrop/backdrop.git BD-1853
+```
+
+> that will give you a branch with 1.x + the changes in that PR
