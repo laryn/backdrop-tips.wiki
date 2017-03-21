@@ -1,3 +1,5 @@
+# How to check out a specific pull request to test changes
+
 Visit the PR link (usually posted in the first comment of an issue), then switch to the "Commits" tab and click on the "< >" button that shows "Browse the repository at this point in the history" when you hover over it:
 
 ![backdrop-github-getting_to_the_pr_branch](https://cloud.githubusercontent.com/assets/2423362/22174439/f9bf7bf2-e032-11e6-9b80-08baa0162bb6.png)
