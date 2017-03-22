@@ -3,9 +3,12 @@ Suggested procedure for moving a site to new server space:
 1. Back-up the existing site by:
 
 	a) Using contributed module ‘Backup and Migrate’ to save site data tables and content as an sql file (only the ‘Quick Backup’ is needed).
+
 	b) Export the current configuration as a gz file by using Configuration Management / Full Export.
+
 	c) Make sure you have an up-to-date copy of the contents of the following directories:
-		 - files
+
+		- files
 		- layouts
 		- libraries
 		- modules
