@@ -1,4 +1,4 @@
-Via @jenlampton in Gitter:
+Via @jenlampton in Gitter (EDIT: [Followup from @olafgrabienski](https://gist.github.com/olafgrabienski/cfc07b395e44daf76968145428b7b733) ):
 
 ```
 <?php
