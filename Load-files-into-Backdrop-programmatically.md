@@ -1,4 +1,4 @@
-Via Gitter (@serundeputy):
+Via Gitter (@serundeputy and @jackaponte):
 
 ```
 <?php
@@ -6,6 +6,7 @@ Via Gitter (@serundeputy):
 // Load file from disk.
 $img = file_get_contents('/Users/geoff/Pictures/plus.jpg');
 $file = file_save_data($img, 'public://plus.jpg', FILE_EXISTS_RENAME);
+file_usage_add($file, 'user', 'user', '1');
 
 print_r('did something.');
 
