@@ -1,3 +1,11 @@
+# Changing your remote's URL (e.g. after transferring the repo to `backdrop-contrib`)
+
+```
+$ git remote set-url origin https://github.com/backdrop-contrib/REPOSITORY.git
+```
+
+Source: [1](https://help.github.com/articles/changing-a-remote-s-url/)
+
 # Pulling changes from a ported module's Drupal upstream
 
 ```
