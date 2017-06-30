@@ -1,6 +1,6 @@
-#[Official API Guide](https://api.backdropcms.org/converting-modules-from-drupal)
+# [Official API Guide](https://api.backdropcms.org/converting-modules-from-drupal)
 
-##Replacing system_settings_form()
+## Replacing system_settings_form()
 
 *@docwilmot on Gitter:*
 
