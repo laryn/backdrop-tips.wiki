@@ -27,3 +27,9 @@ So, in general you can avoid using a plugin by doing the following:
  - Move any `$plugin = array()` definitions from CTools plugin files into a new *_info() hook of your making.
  - Find the place where previously your module called `ctools_get_plugins()` and change it instead to be `module_invoke_all('your_new_info')`.
  - If necessary, include a `'file'` value in the info hook to point at the plugin file. Then module_load_include() this file before calling its functions. In the case of Views wizards, that wasn't necessary because they are all classes and use the autoloader to load themselves.
+
+
+--------
+
+In some cases it may be necessary to copy the relevant snippet of code from the ctools module into your module to replace the function call to ctools. e.g.
+https://github.com/backdrop-contrib/multifield/commit/699fae2a31e176ad86cc851cc7dba83c36f3ee15
