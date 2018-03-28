@@ -1,4 +1,14 @@
-##Point Kalabox to an existing git-cloned directory
+# Lando - update backdrop to git repo example
+
+`git checkout -b update193`
+`lando drush up backdrop`
+`git add -A`
+`git push origin update193`
+
+
+# Deprecated? Kalabox
+
+## Point Kalabox to an existing git-cloned directory
 
 *From a Gitter discussion:*
 
