@@ -1,9 +1,11 @@
 # Lando - update backdrop to git repo example
 
-`git checkout -b update193`
-`lando drush up backdrop`
-`git add -A`
-`git push origin update193`
+```
+git checkout -b update193
+lando drush up backdrop
+git add -A
+git push origin update193
+```
 
 
 # Deprecated? Kalabox
