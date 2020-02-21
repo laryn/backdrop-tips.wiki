@@ -16,4 +16,19 @@ $ git merge upstream/master      _//Or whichever branch you want to merge from_
 $ git push
 ```
 
+# Rebasing 
+
+@quicksketch on Zulip: 
+> For what it's worth, I usually rebase when I'm updating PRs to get my changes on top of everything new. I also fix them locally and then force push over my previous PR branch.
+
+```
+git checkout 1.x
+git pull backdrop 1.x
+git checkout [my-branch-with-conflicts]
+git rebase 1.x
+(fix conflicts)
+git rebase --continue
+git push origin [my-branch-with-conflicts] -f
+```
+
 Some sources: [1](http://digitaldrummerj.me/git-sync-fork-to-master/) [2](http://serundrop.staffordtavern.com/backdropcms-core-repo) [3](https://help.github.com/articles/syncing-a-fork/) 
